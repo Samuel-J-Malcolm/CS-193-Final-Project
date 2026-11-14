@@ -16252,12 +16252,6 @@
                                         "Value": false
                                     }
                                 ]
-                            },
-                            {
-                                "ID": "2a80655f-9f7c-4c93-8c36-3259c86dac61",
-                                "Name": "Texas Toast Garlic Bread",
-                                "IsVegetarian": false,
-                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -16447,12 +16441,6 @@
                                         "Value": false
                                     }
                                 ]
-                            },
-                            {
-                                "ID": "b4ce3703-1fbf-4220-9770-0ef06c7887b1",
-                                "Name": "Mixed Vegetables",
-                                "IsVegetarian": false,
-                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -17030,66 +17018,6 @@
                                     {
                                         "Name": "Wheat",
                                         "Value": true
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "ce631b66-609a-4695-a542-8ebcfb88548a",
-                                "Name": "Roasted Brussels Sprouts",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
                                     }
                                 ]
                             }
