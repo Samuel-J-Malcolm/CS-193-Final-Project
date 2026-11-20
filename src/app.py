@@ -50,7 +50,7 @@ def printFoods(foods):
 global foods 
 foods = {}
 while (True):
-    print("Purdue Dining Menu:\n1: look at today's food\n 2: Enter a date and time to check\n3: Rate the foods that you haven't rated yet\n4: exit")
+    print("Purdue Dining Menu:\n1: look at today's food\n2: Enter a date and time to check\n3: Rate the foods that you haven't rated yet\n4: exit")
     reply = ""
     while(True): 
         reply = input()
