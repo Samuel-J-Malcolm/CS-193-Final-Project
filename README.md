@@ -16,14 +16,16 @@ All of the items that are available now are viewable in a "Right Now page". If y
 
 ## Tech Stack
 
-- **Language:** Python, HTML.
-- **Libraries:** Axios, Flask
-- **External tools:** Dining API.
+- **Language:** Python.
+- **Libraries:** requests, json, datetime
+- **External tools:** Purdue dining API.
 
 ## Setup
 
 Step-by-step: how does someone who just cloned your repo get it
 running?
+
+use python3 -m src.app and follow the instructions
 
 ```bash
 git clone https://github.com/you/your-project
@@ -36,15 +38,19 @@ python -m app.py
 How to actually run the thing, with examples.
 
 ```bash
-Unknown for now
-```
+python3 -m src.app```
 
 ## Roadmap
 
+- [✅] Make the roadmap
+- [✅] Get the data for today
+- [✅] Print the data in a clean form
+- [✅] Get and save the rating data
+- [✅] Get the data for future times
+- [✅] Polish up the MVP
+- [✅] Add usernames so multiple users can use it
+- [ ] Add a way to edit ratings once you make them (without editing the json file)
 
-- [ ] Ask the user to rate food for themselves
-- [ ] 
-- [ ] 
 
 ## Author
 
