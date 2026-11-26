@@ -25,12 +25,11 @@ All of the items that are available now are viewable in a "Right Now page". If y
 Step-by-step: how does someone who just cloned your repo get it
 running?
 
-use python3 -m src.app and follow the instructions
 
 ```bash
-git clone https://github.com/you/your-project
-cd your-project
-python -m app.py
+git clone https://github.com/Samuel-J-Malcolm/CS-193-Final-Project
+cd CS-193-Final-Project
+python3 -m src.app
 ```
 
 ## Usage
