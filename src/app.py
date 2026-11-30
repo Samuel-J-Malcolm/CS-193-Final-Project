@@ -40,16 +40,39 @@ def parseData(foodFile,ratingsFile):
                         if id == None or name == None:
                             continue
                         rating = ratings.get(id,3.1)
-                        foods.append((rating,location,name,id))
+                        foods.append((rating,name,id,location,station.get("Name","Unknown")))
             except:
                 pass
     foods.sort(reverse=True)
-    print(foods, sep='\n')
+    return foods
+def printFoods(foods):
+    print(f"{'Name':<35} | {'Dining Court':^35} | {'Station':<35} | {'rating': <10}")
+    for rating, name, id, court, station in foods:
+        print(f"{name:<35} | {court:^35} | {station:<35} | {rating: <10}")    
+    
+
+    
 
 #end credit 
-if (True):
-    getCurrentData(datetime.timedelta(0))
-    parseData("data/data.json","data/ratings.json")
+while (True):
+    print("Purdue Dining Menu:\n1: look at today's food\n 2: Enter a date and time to check\n3: Rate the foods served today that you haven't rated\n4: exit")
+    reply = ""
+    foods = {}
+    while(True): 
+        reply = input()
+        try:
+            reply = int(reply)
+            assert(reply % 1 == 0 and reply > 0 and reply <= 4)
+            break
+        except:
+            print("Enter a valid input")
+    if reply == 1:
+        getCurrentData(datetime.timedelta(0))
+        foods = parseData("data/data.json","data/ratings.json")
+        printFoods(foods)
+    if reply == 4: 
+        break
+            
     
 
 
