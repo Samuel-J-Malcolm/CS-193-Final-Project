@@ -13,15 +13,43 @@ def fetch_menu(location: str,delta: datetime.timedelta = datetime.timedelta()):
         return r.json()
     except requests.ConnectionError:
         print("Failed to connect!")
-def getCurrentData():
+def getCurrentData(timedelta = datetime.timedelta()):
     data = {}
     for location in locations:
-        data[location] = fetch_menu(location,datetime.timedelta(7));
+        data[location] = fetch_menu(location,timedelta);
     with open("data/data.json", "w", encoding="utf-8") as f:
         json.dump(data, f, indent=4)
+
+def parseData(foodFile,ratingsFile):
+    foods = [] # a list of tuples, where each tuple is of the form (rating, name, id, dining court, station) (rating is first for easy sorting by rating)
+    with open(ratingsFile, "r", encoding="utf-8") as f:
+        ratings = json.load(f)
+    with open(foodFile, "r", encoding="utf-8") as f:
+        data = json.load(f)
+        if data == None:
+            return
+        for location, locationData in data.items():
+            try:
+                meal = locationData["Meals"][0]["Stations"]
+                for station in meal:
+                    meals = station.get("Items",None)
+                    for item in meals:
+                        print(item)
+                        id = item.get("ID",None)
+                        name = item.get("Name",None)
+                        if id == None or name == None:
+                            continue
+                        rating = ratings.get(id,3.1)
+                        foods.append((rating,location,name,id))
+            except:
+                pass
+    foods.sort(reverse=True)
+    print(foods, sep='\n')
+
 #end credit 
 if (True):
-    getCurrentData()
+    getCurrentData(datetime.timedelta(0))
+    parseData("data/data.json","data/ratings.json")
     
 
 
