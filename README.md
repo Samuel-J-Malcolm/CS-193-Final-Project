@@ -12,7 +12,7 @@ The Purdue Dining app takes a long time to answer the one important question a d
 
 All of the items that are available now are viewable in a "Right Now page". If you want to eat later, we have a "Later" page where you pick a specific time.
 
-![System diagram](docs/diagram.png)
+![System diagram](docs/diagram.pdf)
 
 ## Tech Stack
 
