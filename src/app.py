@@ -1,6 +1,8 @@
 import requests, json
 from datetime import datetime
 import datetime as dt
+import os
+
 # Credit to https://github.com/noahrinehart/purdue-dining-bitbar/blob/master/purduedining.12h.py for this code 
 locations = ["Wiley", "Ford", "Hillenbrand","Earhart", "Windsor"] #The "real" dining halls, no on the go or restaurants
 url = "http://api.hfs.purdue.edu/menus/v2/locations/"
@@ -28,7 +30,14 @@ def parseData(foodFile,ratingsFile,time):
             return
         for location, locationData in data.items():
             try:
-                meal = locationData["Meals"][0]["Stations"]
+                for currentMeal in locationData["Meals"]:
+                    start = datetime.strptime(currentMeal["Hours"]["StartTime"], "%H:%M:%S").time()
+                    end = datetime.strptime(currentMeal["Hours"]["EndTime"], "%H:%M:%S").time()
+                    if start <= time < end:
+                        meal = currentMeal["Stations"]
+                        break
+                if meal is None:
+                    continue
                 for station in meal:
                     meals = station.get("Items",None)
                     for item in meals:
@@ -49,6 +58,12 @@ def printFoods(foods):
 #end credit
 global foods 
 foods = {}
+print("Input your username")
+username = input()
+ratingsFile = f"data/ratings_{username}.json"
+if not os.path.exists(ratingsFile):
+    with open(ratingsFile, "w", encoding="utf-8") as f:
+        json.dump({}, f, indent=4)
 while (True):
     print("Purdue Dining Menu:\n1: look at today's food\n2: Enter a date and time to check\n3: Rate the foods that you haven't rated yet\n4: exit")
     reply = ""
@@ -62,7 +77,7 @@ while (True):
             print("Enter a valid input")
     if reply == 1:
         getCurrentData()
-        foods = parseData("data/data.json","data/ratings.json",datetime.today().time())
+        foods = parseData("data/data.json",f"data/ratings_{username}.json",datetime.today().time())
         printFoods(foods)
     if reply == 2:
         print("Enter the date in the form MM/DD/YY")
@@ -83,10 +98,10 @@ while (True):
             except ValueError:
                 print()
         getCurrentData(datetime.combine(date,time))
-        foods = parseData("data/data.json","data/ratings.json",time)
+        foods = parseData("data/data.json",f"data/ratings_{username}.json",time)
         printFoods(foods)
     if reply == 3:
-        with open("data/ratings.json", "r", encoding="utf-8") as f:
+        with open(f"data/ratings_{username}.json", "r", encoding="utf-8") as f:
             ratings = json.load(f)
         rating = ""
         for rating, name, id, court, station in foods:
@@ -110,7 +125,7 @@ while (True):
                 break
         if(len(foods) == 0):
             print("First look at a date with food, then rate")
-        with open("data/ratings.json", "w", encoding="utf-8") as f:
+        with open(f"data/ratings_{username}.json", "w", encoding="utf-8") as f:
             json.dump(ratings, f, indent=4)
     if reply == 4: 
         break
