@@ -50,6 +50,7 @@ python3 -m src.app```
 - [✅] Add usernames so multiple users can use it
 - [ ] Add a way to edit ratings once you make them (without editing the json file)
 
+Demo: https://youtu.be/BEf-PN1_rvQ
 
 ## Author
 
