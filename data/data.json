@@ -8883,66 +8883,6 @@
                         "Name": "BoilerQ",
                         "Items": [
                             {
-                                "ID": "88e0ef1a-85a6-443c-8f9b-98790a19809e",
-                                "Name": "Mini Corn Dogs",
-                                "IsVegetarian": false,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
-                            },
-                            {
                                 "ID": "5befb4c1-9fe2-4d58-aead-4721a7df022b",
                                 "Name": "Thin Cut Fries",
                                 "IsVegetarian": true,
@@ -9252,186 +9192,6 @@
                                 ]
                             },
                             {
-                                "ID": "8ae3c8ee-97f5-4a79-a024-11ac3bb3301b",
-                                "Name": "Onion Poppy Seed Dinner Roll",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "cc4fb58c-3b5f-4438-b665-53ba083530a8",
-                                "Name": "Garlic Roasted Green Beans",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "5dcf50a4-cac2-4969-8ea9-5a4a079be685",
-                                "Name": "Baked Potato",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
                                 "ID": "d2610609-333a-4b5f-9080-dbc40805991a",
                                 "Name": "Whipped Butter",
                                 "IsVegetarian": true,
@@ -9610,6 +9370,18 @@
                                         "Value": false
                                     }
                                 ]
+                            },
+                            {
+                                "ID": "328be8ae-368a-4f4b-a04e-bc80f0126549",
+                                "Name": "Dinner Rolls",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
+                            },
+                            {
+                                "ID": "8bb3efd7-a348-469d-af8c-5f32a9c7a827",
+                                "Name": "Green Beans",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -9673,66 +9445,6 @@
                                     {
                                         "Name": "Vegan",
                                         "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "f14ccb25-4c92-4d7e-9697-dd4b868067ab",
-                                "Name": "Green Bean Stir Fry",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
                                     },
                                     {
                                         "Name": "Wheat",
@@ -10638,64 +10350,10 @@
                                 ]
                             },
                             {
-                                "ID": "107a855e-962b-4c1a-b57e-3afdbd8b361e",
-                                "Name": "Lemon Bundt Cake",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
+                                "ID": "0aaf03f0-6439-438a-b12e-94d0918c1c32",
+                                "Name": "Pound Cake",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -10706,66 +10364,6 @@
                     {
                         "Name": "Simple Servings",
                         "Items": [
-                            {
-                                "ID": "cc4fb58c-3b5f-4438-b665-53ba083530a8",
-                                "Name": "Garlic Roasted Green Beans",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
                             {
                                 "ID": "ede229ff-5348-4da9-b1b5-977d068c9e8c",
                                 "Name": "Roasted Butternut Cassoulet",
@@ -10825,6 +10423,12 @@
                                         "Value": true
                                     }
                                 ]
+                            },
+                            {
+                                "ID": "8bb3efd7-a348-469d-af8c-5f32a9c7a827",
+                                "Name": "Green Beans",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -15759,66 +15363,6 @@
                         "Name": "SafeBytes - Top 9 Free",
                         "Items": [
                             {
-                                "ID": "4f2aff44-1257-4f64-8f8d-e545dabb661b",
-                                "Name": "Chicken Thighs with Princess Rub",
-                                "IsVegetarian": false,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
                                 "ID": "15b91261-ded2-471a-a4cb-11ed537b2fa4",
                                 "Name": "Roasted Garlic Herb Fingerling Potatoes",
                                 "IsVegetarian": true,
@@ -16653,66 +16197,6 @@
                                 ]
                             },
                             {
-                                "ID": "522cb22d-e248-420c-b99d-f53af83a32cb",
-                                "Name": "Spicy Breaded Chicken Breast",
-                                "IsVegetarian": false,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
-                            },
-                            {
                                 "ID": "585b0c64-164d-4ee7-8629-2e9a23197ab8",
                                 "Name": "Bread and Butter Pickle",
                                 "IsVegetarian": true,
@@ -16891,135 +16375,12 @@
                                         "Value": false
                                     }
                                 ]
-                            }
-                        ],
-                        "IconUrl": null,
-                        "ForegroundColor": null,
-                        "BackgroundColor": null,
-                        "Notes": null
-                    },
-                    {
-                        "Name": "Big Bytes",
-                        "Items": [
-                            {
-                                "ID": "61597900-f80b-43a6-a6bf-1b7aa5b841d9",
-                                "Name": "Chicken Parmigiana",
-                                "IsVegetarian": false,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
                             },
                             {
-                                "ID": "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                                "Name": "Garlic and Herb Breadstick",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
+                                "ID": "24077f2a-0140-4a5f-8808-7af919e4e2a8",
+                                "Name": "Breaded pork  Tenderloin ",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
@@ -22518,186 +21879,6 @@
                                         "Value": true
                                     }
                                 ]
-                            },
-                            {
-                                "ID": "11077631-8a36-4d52-9311-de79920bff2d",
-                                "Name": "Honey Butter",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "d2610609-333a-4b5f-9080-dbc40805991a",
-                                "Name": "Whipped Butter",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "51bdc41d-f534-4bac-afb6-14d762f2ea04",
-                                "Name": "Honey Butter Rolls",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
                             }
                         ],
                         "IconUrl": null,
@@ -22757,66 +21938,6 @@
                                     {
                                         "Name": "Vegetarian",
                                         "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
-                            },
-                            {
-                                "ID": "12036663-f89f-4423-9ea4-89408622188b",
-                                "Name": "Beef & Queso Dip",
-                                "IsVegetarian": false,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": false
                                     },
                                     {
                                         "Name": "Vegan",
@@ -28639,124 +27760,16 @@
                                 ]
                             },
                             {
-                                "ID": "4b98cdac-e070-473d-891c-5cebb22bafb0",
-                                "Name": "Parmesan Rolls",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": true
-                                    }
-                                ]
+                                "ID": "c39cf02a-ec48-439d-90fc-df8eaa23c742",
+                                "Name": "Herb Focaccia Bread",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             },
                             {
-                                "ID": "21368dcf-1757-4fe4-bb78-16d07f5ae247",
-                                "Name": "Wiley's Garlic Parmesan Sauce",
-                                "IsVegetarian": true,
-                                "NutritionReady": true,
-                                "Allergens": [
-                                    {
-                                        "Name": "Coconut",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Eggs",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Fish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Gluten",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Milk",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Peanuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Sesame",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Shellfish",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Soy",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Tree Nuts",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Vegetarian",
-                                        "Value": true
-                                    },
-                                    {
-                                        "Name": "Vegan",
-                                        "Value": false
-                                    },
-                                    {
-                                        "Name": "Wheat",
-                                        "Value": false
-                                    }
-                                ]
+                                "ID": "a7c9c311-dfbf-4f83-bb2d-d4cfdf75a896",
+                                "Name": "Marinara Sauce",
+                                "IsVegetarian": false,
+                                "NutritionReady": false
                             }
                         ],
                         "IconUrl": null,
