@@ -37,7 +37,8 @@ python3 -m src.app
 How to actually run the thing, with examples.
 
 ```bash
-python3 -m src.app```
+python3 -m src.app
+```
 
 ## Roadmap
 
